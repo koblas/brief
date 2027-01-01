@@ -47,7 +47,7 @@ jobs:
         with:
           go-version-file: go.mod
 
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           # Keep in step with the golangci-lint devenv.nix provides.
           version: v2.13.2
